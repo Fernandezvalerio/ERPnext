@@ -1,0 +1,10 @@
+ - nombre: Primera interacción Valerio
+  Usos: actions/first-interaction@v1.3.0
+  con:
+    # Token para el repositorio. Se puede pasar usando {{ secrets.GITHUB_TOKEN }}
+    token de repositorio:
+    # Comentar para publicar sobre el primer problema de una persona
+    mensaje-del-problema: # opcional
+    # Comentar para publicar en la primera solicitud de extracción de un individuo
+    pr-message: # opcional
+          
